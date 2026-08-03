@@ -13,18 +13,11 @@
 
 ---
 
-## First-time deployment (Netlify Drop — 2 minutes)
+## First-time deployment (GitHub Pages)
 
-1. Go to **https://app.netlify.com/drop** in a desktop browser
-2. Drag the entire folder (all files) onto the drop zone
-3. Netlify gives you a URL like `https://quirky-name-abc123.netlify.app`
-4. Open that URL on your phone — you'll see the "Add to Home Screen" prompt
 
-> **Keep the Netlify URL secret** — it's not indexed by search engines but
-> anyone who knows it can open the login screen. The login system is your
-> access control.
-
----
+Open the URL on your phone — you'll see the "Add to Home Screen" prompt 
+within the browser settings/ options.
 
 ## Default login credentials
 
@@ -85,7 +78,7 @@ When a new version of the HTML is ready:
 
 ## Installing on Android (Chrome or Edge)
 
-1. Open the Netlify URL in Chrome or Edge
+1. Open the URL in Chrome or Edge
 2. Sign in
 3. Tap the browser menu (⋮) → **Add to Home Screen** (Chrome) or
    **Add to phone** (Edge)
@@ -96,7 +89,7 @@ When a new version of the HTML is ready:
 
 ## Installing on iOS (Safari)
 
-1. Open the Netlify URL in **Safari** (must be Safari — other iOS browsers
+1. Open the URL in **Safari** (must be Safari — other iOS browsers
    cannot install PWAs)
 2. Sign in
 3. Tap the **Share** button (rectangle with arrow) → **Add to Home Screen**
